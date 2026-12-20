@@ -61,6 +61,8 @@ A curated, practical directory of tools, open-source engines, vocal-alignment pi
 - [CapCut Desktop](https://www.capcut.com/) — Fast timeline editor with auto-captions and text animation presets popular for 9:16 TikTok/Reels lyric edits.
 - [Adobe After Effects](https://www.adobe.com/products/aftereffects.html) — Industry standard for hand-keyframed kinetic typography, text animators, and custom motion-design lyric videos.
 - [Aegisub](https://aegisub.org/) — Classic open-source ASS/SSA subtitle timing and karaoke-effect editor, often paired with FFmpeg to burn styled karaoke lyrics into video.
+- [Orkas VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) — MIT-licensed CLI and MCP toolkit for editing motion graphics, captions and music in local MP4 renders. Use an editable timeline to set lyric timings. The core editing and render tools are free without a media account; optional generation uses separately billed provider accounts.
+
 
 ---
 
