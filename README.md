@@ -79,6 +79,7 @@ A curated, practical directory of tools, open-source engines, vocal-alignment pi
 Forced alignment matches **known lyrics** to a vocal track, avoiding the misheard words common in generic speech-to-text auto-captions on singing voices.
 
 - [Demucs (htdemucs)](https://github.com/facebookresearch/demucs) — Hybrid Transformer source separation model commonly used to isolate a clean vocal stem before lyric alignment.
+- [Producer MCP](https://github.com/AceDataCloud/ProducerMCP) — Metered cloud separation of vocals and instrumentals for use before lyric alignment. An Ace Data Cloud application key is required.
 - [torchaudio Forced Alignment (wav2vec2 / MMS)](https://pytorch.org/audio/stable/tutorials/forced_alignment_tutorial.html) — CTC forced-alignment pipelines for accurate word- and line-level lyric timestamps across multiple languages.
 - [WhisperX](https://github.com/m-bain/whisperX) — Fast Whisper transcription combined with wav2vec2 phoneme-level alignment for tight word timestamps.
 - [Montreal Forced Aligner (MFA)](https://montreal-forced-aligner.readthedocs.io/) — Kaldi-based acoustic forced aligner supporting dozens of pronunciation dictionaries.
